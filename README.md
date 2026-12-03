@@ -4,6 +4,7 @@
 [![LangGraph](https://img.shields.io/badge/LangGraph-ReAct-orange)](https://langchain.com)
 [![accuracy](https://img.shields.io/badge/准确率-100%25-brightgreen)](judge/测试结果/)
 [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![CI](https://github.com/JosephHu04/dual-judge/actions/workflows/ci.yml/badge.svg)](https://github.com/JosephHu04/dual-judge/actions/workflows/ci.yml)
 
 > ⚖️ **双裁判评估方法论** — 用两个不同人格的 LLM 交叉验证 AI 回复质量，让评估结果不再依赖单一模型的偏见。
 >
