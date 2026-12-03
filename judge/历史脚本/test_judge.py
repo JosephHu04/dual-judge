@@ -3,8 +3,8 @@ LLM-as-Judge 测试：DeepSeek 当裁判，自动评判 Agent 回复质量
 """
 import sys, os, time, json, random
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "agent主体框架"))
-os.chdir(os.path.join(os.path.dirname(__file__), "..", "agent主体框架"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "agent"))
+os.chdir(os.path.join(os.path.dirname(__file__), "..", "agent"))
 
 from room_service_agent import invoke_agent
 from langchain_openai import ChatOpenAI

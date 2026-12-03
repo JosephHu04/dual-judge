@@ -14,12 +14,12 @@ import os
 
 # 确保项目根目录在 path
 _HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(_HERE, "agent主体框架"))
+sys.path.insert(0, os.path.join(_HERE, "agent"))
 
 
 def cmd_judge(args):
     """双裁判质量评估"""
-    script = os.path.join(_HERE, "裁判系统", "dual_judge.py")
+    script = os.path.join(_HERE, "judge", "dual_judge.py")
     os.system(f"{sys.executable} {script} {' '.join(args)}")
 
 
@@ -50,14 +50,14 @@ def cmd_test(args):
     script_name = suite_map.get(suite)
     if script_name is None:
         # 直接作为文件名
-        script_path = os.path.join(_HERE, "裁判系统", "历史脚本", f"{suite}.py")
+        script_path = os.path.join(_HERE, "judge", "历史脚本", f"{suite}.py")
         if os.path.exists(script_path):
             os.system(f"{sys.executable} {script_path}")
         else:
             print(f"未找到测试套件: {suite}")
         return
 
-    script_path = os.path.join(_HERE, "裁判系统", "历史脚本", f"{script_name}.py")
+    script_path = os.path.join(_HERE, "judge", "历史脚本", f"{script_name}.py")
     if os.path.exists(script_path):
         os.system(f"{sys.executable} {script_path}")
     else:
@@ -66,7 +66,7 @@ def cmd_test(args):
 
 def cmd_dashboard(args):
     """启动可视化仪表盘"""
-    script = os.path.join(_HERE, "裁判系统", "双裁判引擎", "dashboard_server.py")
+    script = os.path.join(_HERE, "judge", "双裁判引擎", "dashboard_server.py")
     os.system(f"{sys.executable} {script}")
 
 
@@ -75,7 +75,7 @@ def cmd_results(args):
     import json
     from datetime import datetime
 
-    report_path = os.path.join(_HERE, "裁判系统", "测试结果", "judge_report.json")
+    report_path = os.path.join(_HERE, "judge", "测试结果", "judge_report.json")
 
     if not os.path.exists(report_path):
         print("暂无评估报告。请先运行: python cli.py judge")
@@ -94,7 +94,7 @@ def cmd_results(args):
     print(f"   耗时:     {report.get('elapsed_seconds', 0):.0f}s")
 
     # 检查弱项测试
-    weakness_path = os.path.join(_HERE, "裁判系统", "测试结果", "weakness_issues.json")
+    weakness_path = os.path.join(_HERE, "judge", "测试结果", "weakness_issues.json")
     if os.path.exists(weakness_path):
         with open(weakness_path, "r", encoding="utf-8") as f:
             wi = json.load(f)

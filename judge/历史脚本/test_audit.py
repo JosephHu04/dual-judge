@@ -5,8 +5,8 @@
 """
 import sys, os, time, json, random
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "agent主体框架"))
-os.chdir(os.path.join(os.path.dirname(__file__), "..", "agent主体框架"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "agent"))
+os.chdir(os.path.join(os.path.dirname(__file__), "..", "agent"))
 
 from room_service_agent import invoke_agent
 
