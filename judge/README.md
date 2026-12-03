@@ -21,7 +21,7 @@ python cli.py results
 ## 目录结构
 
 ```
-裁判系统/
+judge/
 │
 ├── judge_engine.py                 # 🔧 共享裁判引擎（dual_judge + dashboard 共用）
 ├── dual_judge.py                   # ⚖️ 双裁判评估主程序

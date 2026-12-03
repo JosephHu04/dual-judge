@@ -1,11 +1,11 @@
 """
 高难度测试 — 25条复杂场景，含多轮对话
-运行: python 裁判系统/run_hard_tests.py
+运行: python judge/历史脚本/run_hard_tests.py
 """
 import sys, os, time, json
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "agent主体框架"))
-os.chdir(os.path.join(os.path.dirname(__file__), "..", "..", "agent主体框架"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "agent"))
+os.chdir(os.path.join(os.path.dirname(__file__), "..", "..", "agent"))
 
 from room_service_agent import invoke_agent
 

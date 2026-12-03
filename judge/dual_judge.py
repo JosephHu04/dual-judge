@@ -6,9 +6,9 @@
 双 PASS→通过，双 FAIL→拒绝，分歧→保存人工裁决
 
 用法:
-    python 裁判系统/dual_judge.py                          # 默认 24 条内置用例
-    python 裁判系统/dual_judge.py --cases room_service_300  # 300 条全量
-    python 裁判系统/dual_judge.py --cases weakness_300      # 弱项测试
+    python judge/dual_judge.py                          # 默认 24 条内置用例
+    python judge/dual_judge.py --cases room_service_300  # 300 条全量
+    python judge/dual_judge.py --cases weakness_300      # 弱项测试
 """
 import os
 import sys
@@ -19,7 +19,7 @@ from datetime import datetime, timezone, timedelta
 
 # 路径设置
 _HERE = os.path.dirname(os.path.abspath(__file__))
-_AGENT_DIR = os.path.join(_HERE, "..", "agent主体框架")
+_AGENT_DIR = os.path.join(_HERE, "..", "agent")
 sys.path.insert(0, _AGENT_DIR)
 os.chdir(_AGENT_DIR)
 

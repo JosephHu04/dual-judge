@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue)](https://python.org)
 [![LangGraph](https://img.shields.io/badge/LangGraph-ReAct-orange)](https://langchain.com)
-[![accuracy](https://img.shields.io/badge/准确率-100%25-brightgreen)](裁判系统/测试结果/)
+[![accuracy](https://img.shields.io/badge/准确率-100%25-brightgreen)](judge/测试结果/)
 [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 > ⚖️ **双裁判评估方法论** — 用两个不同人格的 LLM 交叉验证 AI 回复质量，让评估结果不再依赖单一模型的偏见。
@@ -64,7 +64,7 @@ AI Agent 测试有个根本难题：**谁来判定回复对不对？**
 ## 🧰 项目组成
 
 ```
-├── 裁判系统/                 ← ★ 核心产品：独立可复用的双裁判引擎
+├── judge/                ← ★ 核心产品：独立可复用的双裁判引擎
 │   ├── judge_engine.py               共享引擎（dual_judge + dashboard 共用）
 │   ├── dual_judge.py                 双裁判 CLI 主程序
 │   ├── 双裁判引擎/
@@ -74,13 +74,13 @@ AI Agent 测试有个根本难题：**谁来判定回复对不对？**
 │   ├── 测试用例集/                    可复用的测试用例格式
 │   └── README.md
 │
-├── agent主体框架/             ← 示例：一个酒店客房服务 Agent
+├── agent/                ← 示例：一个酒店客房服务 Agent
 │   ├── room_service_agent.py         LangGraph ReAct Agent
 │   ├── server.py                     FastAPI 服务器
 │   └── tools_api/mock_services.py    8 个 Mock 服务工具
 │
-├── cli.py                             统一命令行入口
-└── ui界面文件/                         示例前端界面
+├── cli.py                统一命令行入口
+└── ui/                   示例前端界面
 ```
 
 > 💡 **裁判系统完全独立于具体的 Agent。** 你只需要把你的 Agent 的调用接口换成你自己的，裁判引擎不用改一行代码。
@@ -105,7 +105,7 @@ python cli.py results
 
 ### 裁判配置
 
-编辑 `裁判系统/双裁判引擎/judge_config.json` 或用环境变量：
+编辑 `judge/双裁判引擎/judge_config.json` 或用环境变量：
 
 ```json
 {

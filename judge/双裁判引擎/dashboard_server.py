@@ -1,7 +1,7 @@
 """
 裁判仪表盘后端 — SSE 实时推送 + 真实双裁判评分
 ================================================
-启动: python 裁判系统/双裁判引擎/dashboard_server.py
+启动: python judge/双裁判引擎/dashboard_server.py
 然后浏览器打开 http://localhost:8888
 
 提供:
@@ -20,8 +20,8 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 # 路径
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _ROOT = os.path.join(_HERE, "..", "..")
-_AGENT_DIR = os.path.join(_ROOT, "agent主体框架")
-_JUDGE_DIR = os.path.join(_ROOT, "裁判系统")
+_AGENT_DIR = os.path.join(_ROOT, "agent")
+_JUDGE_DIR = os.path.join(_ROOT, "judge")
 sys.path.insert(0, _AGENT_DIR)
 sys.path.insert(0, _JUDGE_DIR)
 os.chdir(_AGENT_DIR)

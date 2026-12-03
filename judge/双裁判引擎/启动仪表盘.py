@@ -1,7 +1,7 @@
 """
 一键启动测试仪表盘（简化为 dashboard_server.py 的入口包装）
 ==========================================================
-用法: python 裁判系统/双裁判引擎/启动仪表盘.py
+用法: python judge/双裁判引擎/启动仪表盘.py
 """
 import subprocess
 import sys

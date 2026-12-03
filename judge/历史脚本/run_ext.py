@@ -3,7 +3,7 @@ import json, time, sys, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
-AGENT = os.path.join(ROOT, "agent主体框架")
+AGENT = os.path.join(ROOT, "agent")
 sys.path.insert(0, AGENT)
 os.chdir(AGENT)
 

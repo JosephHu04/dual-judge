@@ -144,7 +144,7 @@ async def chat(request: ChatRequest):
 @app.get("/monitor", response_class=HTMLResponse)
 async def monitor_page():
     """实时监控面板"""
-    monitor_path = os.path.join(os.path.dirname(__file__), "..", "ui界面文件", "monitor.html")
+    monitor_path = os.path.join(os.path.dirname(__file__), "..", "ui", "monitor.html")
     if os.path.exists(monitor_path):
         with open(monitor_path, "r", encoding="utf-8") as f:
             return f.read()
@@ -154,7 +154,7 @@ async def monitor_page():
 @app.get("/chat", response_class=HTMLResponse)
 async def chat_page():
     """聊天界面"""
-    chat_path = os.path.join(os.path.dirname(__file__), "..", "ui界面文件", "chat_ui.html")
+    chat_path = os.path.join(os.path.dirname(__file__), "..", "ui", "chat_ui.html")
     if os.path.exists(chat_path):
         with open(chat_path, "r", encoding="utf-8") as f:
             return f.read()
@@ -164,7 +164,7 @@ async def chat_page():
 @app.get("/", response_class=HTMLResponse)
 async def launch_panel():
     """启动面板"""
-    panel_path = os.path.join(os.path.dirname(__file__), "..", "ui界面文件", "启动面板.html")
+    panel_path = os.path.join(os.path.dirname(__file__), "..", "ui", "启动面板.html")
     if os.path.exists(panel_path):
         with open(panel_path, "r", encoding="utf-8") as f:
             return f.read()
